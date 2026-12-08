@@ -366,7 +366,7 @@ HttpContext.Session.SetInt32("IsAdmin", user.IsAdmin ? 1 : 0);
 
 ## Authors
 
-**Developer:** Biniyam Firde  
+**Developer:** B F  
 **Project:** Cinema Ticket System  
 **Date:** October 2025
 
